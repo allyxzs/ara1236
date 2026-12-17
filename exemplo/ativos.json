@@ -1,0 +1,54 @@
+{
+  "assets": [
+    {
+      "id": "M1",
+      "name": "CNC mill",
+      "failures30d": 9,
+      "mttrHours": 5.5,
+      "downtimeHours": 49.5,
+      "spareWaitHours": 18,
+      "repeatFailurePct": 44,
+      "ageYears": 11
+    },
+    {
+      "id": "M2",
+      "name": "Air compressor",
+      "failures30d": 4,
+      "mttrHours": 3,
+      "downtimeHours": 12,
+      "spareWaitHours": 2,
+      "repeatFailurePct": 25,
+      "ageYears": 7
+    },
+    {
+      "id": "M3",
+      "name": "Packaging line",
+      "failures30d": 12,
+      "mttrHours": 2.2,
+      "downtimeHours": 26.4,
+      "spareWaitHours": 9,
+      "repeatFailurePct": 58,
+      "ageYears": 9
+    },
+    {
+      "id": "M4",
+      "name": "Forklift fleet",
+      "failures30d": 2,
+      "mttrHours": 1.5,
+      "downtimeHours": 3,
+      "spareWaitHours": 0.5,
+      "repeatFailurePct": 0,
+      "ageYears": 4
+    },
+    {
+      "id": "M5",
+      "name": "Boiler",
+      "failures30d": 3,
+      "mttrHours": 8,
+      "downtimeHours": 24,
+      "spareWaitHours": 11,
+      "repeatFailurePct": 33,
+      "ageYears": 15
+    }
+  ]
+}
